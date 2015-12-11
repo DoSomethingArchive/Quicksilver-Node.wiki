@@ -1,3 +1,3 @@
 Welcome to the MessageBroker-Node wiki!
 
-- mb-logging-api
+- [mb-logging-api](https://github.com/DoSomething/MessageBroker-Node/wiki/mb-logging-api)
